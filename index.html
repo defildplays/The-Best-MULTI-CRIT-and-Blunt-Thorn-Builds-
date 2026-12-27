@@ -135,14 +135,14 @@ header.site-header{display:block;padding:0}
 @media(min-width:981px){.rcRun{gap:9px;padding:12px}.rcActions{display:grid;gap:6px}.rcRun .rcStat{font-size:14px}.rcRun .ev{font-size:11px}}
 .rcStat .context,.context{display:block;font-size:12px;line-height:1.55;color:#f6d28a;margin-top:5px}
 #rail nav{display:grid;overflow:visible}#rail nav a{white-space:normal}
-.rcStat .bothWins{color:#81e7c4;font-weight:700;margin-bottom:4px}#samePlayer h3{margin:18px 0 6px;font-size:16px}#switchList .context{font-weight:400} .switchFilter{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.switchFilter input{flex:1;min-width:0}.switchFilter select{max-width:100%}@media(max-width:550px){.switchFilter input,.switchFilter select{flex:1 1 100%;width:100%}}</style></head>
+.rcStat .bothWins{color:#81e7c4;font-weight:700;margin-bottom:4px}.rcMark{display:block;color:#ffda8b;font-size:12px;line-height:1.45;margin:4px 0}.rcBrowse{padding:10px 16px;font-size:13px;color:#b9c9de;background:#101926}.rcResult .rcHeading small{white-space:normal}.rcResult .rcHeading .id{display:flex;align-items:center;gap:10px}.rcResult .rcHeading .id small{display:block}.rcResult .rcHeading img{width:38px;height:38px}.rcResult .rcHeading{gap:7px}.rcResult summary{color:#f4d296}</style></head>
 <body id="home"><header class="site-header im-topbar"><div class="im-header-inner"><button type="button" id="railMenu" aria-controls="rail" aria-expanded="false" aria-label="Search and sections">☰</button><a class="im-brand" href="#home" aria-label="ImDefild Lost Ark Guides">IMDEFILD<small>LOST ARK GUIDES</small></a><nav class="im-socials" aria-label="ImDefild socials"><a href="https://www.youtube.com/@ImDefild" target="_blank" rel="noopener" aria-label="YouTube"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M21 7c-.2-1.4-1-2.4-2.5-2.6a65 65 0 0 0-13 0C4 4.6 3.2 5.6 3 7a33 33 0 0 0 0 10c.2 1.4 1 2.4 2.5 2.6a65 65 0 0 0 13 0c1.5-.2 2.3-1.2 2.5-2.6a33 33 0 0 0 0-10ZM10 16V8l6 4Z"/></svg><span>YouTube</span></a><a href="https://www.twitch.tv/imdefild" target="_blank" rel="noopener" aria-label="Twitch"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M4 2h18v13l-6 6h-5l-3 3v-3H2V6Zm2 2v14h5v3l3-3h4l2-2V4Zm5 3h2v6h-2Zm5 0h2v6h-2Z"/></svg><span>Twitch</span></a><a href="https://discord.gg/imdefild" target="_blank" rel="noopener" aria-label="Discord"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M19 5a17 17 0 0 0-4.3-1.3l-.5 1A16 16 0 0 0 9.8 4l-.5-1A17 17 0 0 0 5 5C2.5 8.6 2 12 2.3 15.5A17 17 0 0 0 7.5 18l1.1-1.6-1.7-.8.4-.3c3.4 1.6 7.6 1.6 11 0l.4.3-1.7.8L18 18a17 17 0 0 0 5.2-2.5C23.7 11.4 22.3 8 19 5zM9.2 13.5c-.8 0-1.4-.7-1.4-1.6s.6-1.6 1.4-1.6 1.4.7 1.4 1.6-.6 1.6-1.4 1.6zm5.6 0c-.8 0-1.4-.7-1.4-1.6s.6-1.6 1.4-1.6 1.4.7 1.4 1.6-.6 1.6-1.4 1.6z"/></svg><span>Discord</span></a><a href="https://www.patreon.com/ImDefild" target="_blank" rel="noopener" aria-label="Patreon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h4v18H3Z"/><circle cx="16" cy="9" r="6"/></svg><span>Patreon</span></a></nav></div></header><div class="guideWrap"><aside id="rail"><div class="label">Find a build</div><input id="railQuery" type="search" aria-label="Find builds by class or spec" placeholder="Class or spec" autocomplete="off"><div id="railHits" aria-live="polite"></div><nav aria-label="Sections"><a href="#roster"><span>00</span>My roster</a><a href="#patch"><span>01</span>Patch highlights</a><a href="#finder"><span>02</span>Build finder</a><a href="#matched"><span>03</span>Similar CP</a><a href="#specs"><span>04</span>All 56 specs</a><a href="#power"><span>05</span>CP outliers</a></nav><a class="railTop" href="#home">↑ Back to top</a></aside>
 <main><section class="hero"><div class="label">Lost Ark &nbsp; / &nbsp; NA + EU &nbsp; • &nbsp; 26 Dec 2026</div><h1>Multi-Crit<br><span class="gold">vs. Blunt Thorn</span></h1><p><span id="qTotal"></span> player performances above the previous Q3 · <strong class="gold"><span id="cTotal"></span> above the ceiling</strong></p></section>
 <div class="stats" id="stats"></div><details class="scope"><summary>What the numbers cover</summary><p>Patch comparisons use matched 500 CP brackets through Dec 26. The Dec 27 raid charts cover 514,924 earlier and 194,723 current entries across eight encounters at the full available CP range. Players can appear more than once.</p><p>Build examples come from a smaller set of individual logs. Verified improvements compare the same character on the same gate within 1% CP. Switches with a conflicting result stay in the full list. Clear time, group and execution can also affect damage.</p><a class="link" href="https://lostark.bible/stats/raids" target="_blank" rel="noopener">Raid statistics ↗</a></details>
 <section id="roster">
 <div class="flex"><div><div class="label">Roster checker &nbsp; / &nbsp; December 16–26</div><h2>Check your roster</h2></div><div class="rcCount" id="rcCount">0 / 6 selected</div></div>
-<p>Choose up to six specs. Add your current build to hide it, or enter CP to match within 1%.</p><div class="flagRow"><span><span class="ev ok">Verified improvement</span> Higher nDPS after switching on the same gate within 1% CP</span><span><span class="ev star">Standout run</span> Above the previous 75th percentile without a verified switch</span></div>
-<details class="scope" id="samePlayer"><summary>All matched switches · <span id="switchCount"></span></summary><p>Each run compares one character with their own previous Blunt Thorn average on the same gate within 1% CP. When the character ran Blunt Thorn earlier in the same patch, that run takes priority. Each gain applies to the listed gate.</p><div class="switchFilter"><input id="switchSearch" type="search" aria-label="Filter matched switches" placeholder="Class, spec, player or gate"><select id="switchOutcome" aria-label="Filter switch outcome"><option value="">All results</option><option value="up">Gained nDPS</option><option value="down">Lost nDPS</option><option value="recent">Same patch</option></select></div><div id="switchList"></div></details><div id="rcSlots"></div>
+<p>Choose up to six specs. Add your build to hide it or enter CP to find runs within 1%. Verified gains compare the same character. Standouts compare a run with the previous patch.</p>
+<div id="rcSlots"></div>
 <div class="rcBar"><span id="rcStatus" role="status" aria-live="polite"></span><button type="button" class="on" id="rcScan">Scan roster →</button></div>
 <div id="rcOutput"></div>
 
@@ -306,7 +306,7 @@ function buildDetail(d){
  return '<details><summary>'+esc(x[1])+' · '+gate(x[0])+' · '+fmt(x[5])+' CP · <strong>'+millions(x[7])+' nDPS</strong></summary><p>'+stamps(x)+' · '+duration(x[8])+' · '+loglink(x,'Open run ↗')+'</p>'+buildBits(x)+prior+'</details>'
  }).join('')
  }).join('')
- modal(id(d,'Builds &amp; logs'),intro+(out||empty)+'<button class="more" onclick="specDetail(all.find(z=>z.d===data['+data.indexOf(d)+']))">Back to spec</button>')
+ modal(id(d,'Builds & logs'),intro+(out||empty)+'<button class="more" onclick="specDetail(all.find(z=>z.d===data['+data.indexOf(d)+']))">Back to spec</button>')
 }
 
 
@@ -470,7 +470,7 @@ const showRow=x=>line([esc(x[1])+'<small>'+stamps(x)+'</small>',fmt(x[5])+' CP',
 function huntDetail(z){
  let {x,d,src,vs,gain,band,again,personal}=z;
  let s='<h3>'+esc(x[1])+' · '+gate(x[0])+' · '+stamps(x)+'</h3><div class="stats"><strong>'+fmt(x[5])+' CP</strong><strong class="up">'+dmg(x[7])+' nDPS</strong><span>'+dmg(x[6])+' DPS</span><span>'+duration(x[8])+'</span>'+loglink(x,'Full encounter ↗')+'</div>';
- s+='<h3>'+snapshot(d,x)+'</h3>'+buildBits(x)+'<h3>Previous patch · '+range(band[1])+' CP</h3><p>'+fmt(band[2])+' entries · Median '+dmg(band[3])+' ('+color(gain)+') · Q3 '+dmg(band[6])+' ('+color(vs)+')</p>';s+=line(['Ceiling',dmg(band[8]),color(z.over),'Current ceiling',dmg(band[9])])+bandTable(band);
+ if(x[0]==='3L')s+='<p class="checkNote">Cathedral G2 · '+g2Time(x)+' · The patch bracket combines both clear times.</p>'; s+='<h3>'+snapshot(d,x)+'</h3>'+buildBits(x)+'<h3>Previous patch · '+range(band[1])+' CP</h3><p>'+fmt(band[2])+' entries · Median '+dmg(band[3])+' ('+color(gain)+') · Q3 '+dmg(band[6])+' ('+color(vs)+')</p>';s+=line(['Ceiling',dmg(band[8]),color(z.over),'Current ceiling',dmg(band[9])])+bandTable(band);
  if(src.length)s+='<h3>'+color(personal)+' vs. this character’s prior average across builds</h3><p>Same encounter and spec, within 1% CP. '+cpTag(x,src)+'</p>'+src.map(showRow).join('');
  if(again.length)s+='<h3>More clears over Q3 on this path</h3>'+again.map(v=>line([gate(v.x[0])+'<small>'+stamps(v.x)+'</small>',fmt(v.x[5])+' CP',dmg(v.x[7])+' nDPS',color(v.vs)+' vs. Q3',loglink(v.x)])).join('');
  if(['4ubsyvC','FtQehKw','oT3kRyR','BXH4uQp','xZwCYfY'].includes(x[3]))s+='<p class="notice">The source page was unavailable during the follow-up check. This entry uses the previously saved encounter record.</p>';
@@ -764,7 +764,7 @@ function rcFind(v,coverage=false){
 }
 function rcInspect(i,j){
  let {z,ref,gain,prior,before,personal}=rcFound[i][j],{x,d,band}=z
- let info=evidence(before)+'<div class="stats">'+color(gain)+' vs. '+(personal?'your run':before?'own prior BT average':'previous Q3')+' · '+millions(ref)+' → '+millions(x[7])+' nDPS</div>'
+ let info=evidence(before)+rcMarkCeiling(z)+'<div class="stats">'+color(gain)+' vs. '+(personal?'your run':before?'own prior BT average':'previous Q3')+' · '+millions(ref)+' → '+millions(x[7])+' nDPS</div>'
  info+='<p>'+gate(x[0])+' · '+stamps(x)+' · '+fmt(x[5])+' CP · '+duration(x[8])+' · '+loglink(x,'Open full run ↗')+'</p>'
  info+='<div class="loadPair"><div><h3>'+esc(x[1])+' · '+esc(x[2])+'</h3>'+buildBits(x)+'</div><div><h3>Previous patch · '+range(band[1])+' CP</h3><p>'+fmt(band[2])+' entries · All builds'+(x[0]==='3L'?' · Mixed clear times, for context only':'')+'</p>'+[['Median',3],['Q3',6],['Ceiling',8]].map(([label,k])=>band[k]?'<p>'+label+' · '+millions(band[k])+' '+color(delta(x[7],band[k]))+'</p>':'').join('')+'</div></div>'
  if(before)info+='<h3>Same character · '+color(delta(x[7],before))+' vs. earlier BT</h3><p>Prior BT average '+millions(before)+' nDPS on this gate, within 1% CP. '+cpTag(x,prior)+timingLabel(x,prior)+'</p>'+prior.map(y=>showRow(y)+'<p>'+recordedChanges(y,x)+'</p>'+buildBits(y)).join('')
@@ -783,7 +783,7 @@ function rcInspect(i,j){
 }
 function rcRun(r,i,j){
  const {z,ref,gain,before,personal}=r,{x}=z
- return '<div class="rcRun"><div class="rcStat">'+evidence(before)+(repeatedWin(r)?'<small class="bothWins">Improved in both resets</small>':'')+'<strong>'+esc(x[1])+'</strong>'+(before?acrossResets(x):'')+'<small>'+gate(x[0])+' · '+stamps(x)+(x[0]==='3L'?' · '+duration(x[8]):'')+'</small></div><div class="rcStat"><strong class="gold">'+esc(x[9])+'</strong><small>'+fmt(x[5])+' CP · '+(onBT(x)?'BT':x[10]+'% MC')+'</small>'+(r.cp?'<small>'+pct(delta(x[5],r.cp))+' CP vs. you</small>':'')+(before?'<small>vs. prior BT · '+(personal?pct(delta(x[7],before))+' nDPS · ':'')+cpTag(x,r.prior)+'</small>':'')+'</div><div class="rcStat"><strong>'+millions(ref)+' → '+millions(x[7])+'</strong><small>'+(personal?'Your run':before?'Prior BT average':'Old Q3')+' → recorded nDPS</small></div><div class="rcStat">'+color(gain)+'<small>'+(personal?'vs. your run':before?'vs. own prior BT':'vs. old Q3')+'</small></div><div class="rcActions"><button onclick="rcInspect('+i+','+j+')">View build</button>'+loglink(x,'Run ↗')+'</div></div>'
+ return '<div class="rcRun"><div class="rcStat">'+evidence(before)+rcMarkCeiling(z)+(repeatedWin(r)?'<small class="bothWins">Improved in both resets</small>':'')+'<strong>'+esc(x[1])+'</strong>'+(before?acrossResets(x):'')+'<small>'+gate(x[0])+' · '+stamps(x)+(x[0]==='3L'?' · '+duration(x[8]):'')+'</small></div><div class="rcStat"><strong class="gold">'+esc(x[9])+'</strong><small>'+fmt(x[5])+' CP · '+(onBT(x)?'BT':x[10]+'% MC')+'</small>'+(r.cp?'<small>'+pct(delta(x[5],r.cp))+' CP vs. you</small>':'')+(before?'<small>vs. prior BT · '+(personal?pct(delta(x[7],before))+' nDPS · ':'')+cpTag(x,r.prior)+'</small>':'')+'</div><div class="rcStat"><strong>'+millions(ref)+' → '+millions(x[7])+'</strong><small>'+(personal?'Your run':before?'Prior BT average':'Old Q3')+' → recorded nDPS</small></div><div class="rcStat">'+color(gain)+'<small>'+(personal?'vs. your run':before?'vs. own prior BT':'vs. old Q3')+'</small></div><div class="rcActions"><button onclick="rcInspect('+i+','+j+')">View build</button>'+loglink(x,'Run ↗')+'</div></div>'
 }
 function rcRefresh(save=false){
  if(save)try{localStorage.setItem(rcKey,JSON.stringify(rcData));rcStored=true}catch{rcStored=false}
@@ -793,30 +793,47 @@ function rcRefresh(save=false){
  $('rcScan').disabled=!rcData.some(v=>v.c)
  $('rcStatus').textContent=(count?'Ready to check '+count+' of 6 slots.':'Choose a class and spec to start.')+(rcStored?'':' Browser saving unavailable.')
 }
+
+function rcMarkCeiling(z){
+ return z.over>0?'<span class="rcMark">'+(z.over<.005?'&lt;0.01%':pct(z.over))+' above prior ceiling</span>':''
+}
+function rcExtra(v,rows){
+ const d=rcSpec(v),cp=rcNum(v.cp),used=new Set(rows.map(r=>r.z.x))
+ return candidates.filter(({x,d:spec})=>spec===d&&!used.has(x)&&(!v.g||x[0]===v.g)&&(!cp||closeCP(x[5],cp))&&
+ (!v.pace||x[0]!=='3L'||g2Time(x)===v.pace)&&(v.node==='Multi-Crit'?onBT(x):v.node!==x[9]))
+ .sort((a,b)=>b.over-a.over)
+}
+function rcBrowse(z){
+ const {x,over,vs}=z
+ return '<div class="rcRun"><div class="rcStat"><strong>'+esc(x[1])+'</strong><small>'+gate(x[0])+' · '+stamps(x)+'</small></div><div class="rcStat"><strong class="gold">'+esc(x[9])+'</strong><small>'+fmt(x[5])+' CP'+(onBT(x)?'':' · '+x[10]+'% MC')+'</small></div><div class="rcStat"><strong>'+dmg(x[7])+' nDPS</strong><small>'+duration(x[8])+(x[0]==='3L'?' · Mixed times in bracket':'')+'</small></div><div class="rcStat">'+(over>0?rcMarkCeiling(z):color(vs)+'<small>vs. prior Q3</small>')+'</div><div class="rcActions"><button onclick="huntDetail(candidates['+candidates.indexOf(z)+'])">View build</button>'+loglink(x,'Run ↗')+'</div></div>'
+}
 function rcScanRoster(){
  let checked=0,hits=0,invalid=0
  rcFound=rcData.map((v,i)=>{
-  let error=rcError(v)
+  const error=rcError(v)
   $('rcIssue'+i).textContent=error
   if(error)invalid++
   if(!rcSpec(v)||error)return []
   checked++
-  let r=rcFind(v)
-  if(r.length)hits++
-  return r
+  const rows=rcFind(v)
+  if(rows.length)hits++
+  return rows
  })
- $('rcStatus').textContent=checked+' checked · '+hits+' with matches'+(invalid?' · '+invalid+' incomplete':'')+(checked&&!hits?' · No new build suggestions.':'')
+ $('rcStatus').textContent=checked+' checked · '+hits+' with suggestions'+(invalid?' · '+invalid+' incomplete':'')
  $('rcOutput').innerHTML=rcFound.map((rows,i)=>{
-  if(!rows.length){
-   const v=rcData[i],spec=rcSpec(v)
-   if(!spec||rcError(v))return ''
-   const msg=rcFind(v,true).length?'No clear upgrade found':'Not enough comparable runs'
-   return '<div class="rcResult"><div class="rcHeading">'+id(spec,'Slot '+(i+1)+' &middot; '+spec.c)+'<strong class="ev none">'+msg+'</strong></div></div>'
-  }
-  let d=rcSpec(rcData[i]),first=rows[0]
-  return '<div class="rcResult"><div class="rcHeading">'+id(d,'Slot '+(i+1)+' · '+d.c)+'<small>'+rows.length+(rows.length===1?' run':' runs')+'</small></div>'+rcRun(first,i,0)+(rows.length>1?'<details><summary>See '+(rows.length-1)+' more '+(rows.length===2?'run':'runs')+'</summary>'+rows.slice(1).map((r,j)=>rcRun(r,i,j+1)).join('')+'</details>':'')+'</div>'
+  const v=rcData[i],d=rcSpec(v)
+  if(!d||rcError(v))return ''
+  const extra=rcExtra(v,rows),n=extra.filter(z=>z.over>0).length
+  const head=rows.length?rows.length+(rows.length===1?' suggestion':' suggestions'):'No clear upgrade found'
+  let out='<div class="rcResult"><div class="rcHeading">'+id(d,'Slot '+(i+1)+' · '+rcName(d.c))+'<small>'+head+'</small></div>'
+  if(rows.length)out+=rcRun(rows[0],i,0)
+  if(rows.length>1)out+='<details><summary>See '+(rows.length-1)+' more '+(rows.length===2?'suggestion':'suggestions')+'</summary>'+rows.slice(1).map((r,j)=>rcRun(r,i,j+1)).join('')+'</details>'
+  if(extra.length)out+='<details '+(rows.length?'':'open')+'><summary>Explore '+extra.length+(extra.length===1?' other run':' other runs')+(n?' · '+n+' above the previous ceiling':'')+'</summary><div class="rcBrowse">For reference only · Compared with the previous patch in the same 500 CP bracket.</div>'+extra.map(rcBrowse).join('')+'</details>'
+  return out+'</div>'
  }).join('')
 }
+
+
 $('rcSlots').innerHTML=rcData.map((v,i)=>rcSlot(i)).join('')
 function rcUpdate(e){
  const el=e.target,k=el.dataset.key
@@ -874,19 +891,19 @@ if(typeof window!=='undefined'){
  window.addEventListener('scroll',active,{passive:true});active()
 }
 
-function switchDetails(z){
- const {d,x,old,before,change}=z
- const card=y=>'<article><div class="clearLine">'+loglink(y)+'<strong>'+stamps(y)+'</strong></div><p>'+fmt(y[5])+' CP · '+millions(y[7])+' nDPS · '+duration(y[8])+'</p>'+buildBits(y)+'</article>'
- return '<details><summary>'+gate(x[0])+' · '+stamps(x)+' · '+color(change)+' nDPS · '+cpTag(x,old)+(old.some(y=>!y[12].length)||!x[12].length?'<small class="context">Partial build details</small>':'')+acrossResets(x)+'</summary><p>'+millions(before)+' prior BT average → '+millions(x[7])+' nDPS '+timingLabel(x,old)+'</p>'+lossLine(z)+'<div class="logPairs">'+old.map(card).join('')+card(x)+'</div></details>'
-}
-$('switchCount').textContent=strictRows.length+' runs · '+uniq(strictRows.map(t=>player(t.x))).length+' characters'
-function filterSwitches(){
- const q=normalizeSearch($('switchSearch').value||''),mode=$('switchOutcome').value
- const matches=strictRows.filter(({x,d,old,change})=>(!q||normalizeSearch([d.c,d.s,x[1],x[9],gate(x[0])].join(' ')).includes(q))&&(!mode||mode==='up'&&change>0||mode==='down'&&change<0||mode==='recent'&&old[0][4]>=cut))
- $('switchList').innerHTML=group(matches,z=>z.d.s+' '+player(z.x)).map(rows=>'<h3>'+esc(rows[0].d.s)+' · '+esc(rows[0].x[1])+'</h3>'+rows.sort((a,b)=>a.x[0].localeCompare(b.x[0])||a.x[4]-b.x[4]).map(switchDetails).join('')).join('')||'<p>No matching switches.</p>'
-}
-$('switchSearch').oninput=$('switchOutcome').onchange=filterSwitches
-filterSwitches()
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
