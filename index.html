@@ -35,10 +35,48 @@
 #personal .buttons,#matched .buttons{margin:14px 0;gap:8px}.auditPager{display:flex;gap:10px;align-items:center;justify-content:center;padding:10px}.auditPager button:disabled{opacity:.42;cursor:default}
 @media(max-width:900px){.auditGrid,.auditGrid.sw{grid-template-columns:repeat(3,minmax(0,1fr));gap:13px 10px;padding:14px}.auditGrid>:first-child{grid-column:span 2}.auditGrid>:nth-child(2){text-align:right}.auditHead{display:none}.auditGrid .metricLabel{display:block;font-size:11px;color:var(--gold);letter-spacing:.5px;margin-bottom:4px}.auditGrid small{font-size:11px}.auditGrid b{font-size:16px}.auditGrid .id{padding:0}.auditGrid strong{font-size:13px}.auditGrid.sw>:last-child{text-align:right}.evidence{gap:8px 16px}.evidence strong{font-size:18px}}
 @media(max-width:560px){.loadPair{grid-template-columns:1fr}.auditGrid,.auditGrid.sw{padding:12px 9px;gap:12px 6px}.auditGrid .id img{width:29px;height:29px}.auditGrid .id{gap:6px}.auditGrid .id small{font-size:11px}.auditGrid .metricLabel{letter-spacing:0}.auditGrid small{line-height:1.45}.swGroup{padding:9px}.auditPager{font-size:12px}}
+#roster{scroll-margin-top:12px;padding:24px 0 34px}#roster h2{margin:4px 0}#roster p{max-width:950px}#rcSlots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 14px;align-items:start}
+.rcSlot{padding:14px;background:linear-gradient(125deg,#141f2e,#101722);border:1px solid #2b394b;border-radius:12px;min-width:0}
+.rcSlot[data-ready=yes]{border-color:#766849;background:linear-gradient(125deg,#202634,#101722)}
+.rcTitle,.rcBar,.rcHeading,.rcActions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.rcTitle{min-height:36px;margin-bottom:12px;flex-wrap:nowrap}.rcTitle strong{font-size:14px;line-height:1.28;overflow-wrap:anywhere;flex:1}
+.rcTitle img,.rcNum{width:36px;height:36px;border-radius:50%;flex:none}.rcNum{display:grid;place-items:center;color:var(--gold);background:#0b111c;border:1px solid #455163;font-weight:bold}
+.rcCount{background:#1c2330;border-radius:20px;padding:6px 14px;font-weight:700;color:var(--gold)}
+.rcSlot label,.rcStat small,.rcTitle small,.rcHeading small{display:block;color:var(--muted);font-size:12px;line-height:1.5}.rcSlot label{min-width:0}
+.rcSlot input,.rcSlot select{display:block;width:100%;margin-top:5px;height:41px;padding:7px 8px;font-size:14px;text-overflow:ellipsis}
+.rcSlot select:disabled{opacity:.62;cursor:default}
+.rcFields{display:grid;grid-template-columns:1fr 1.16fr;gap:8px}.rcOptional{display:grid;grid-template-columns:1.55fr 1fr;gap:10px;margin-top:8px}
+.rcSlot details,.rcNotes{border:0;background:transparent;padding:0;margin:10px 0 0}.rcSlot summary,.rcNotes summary{font-size:13px;font-weight:600;padding:3px 0;color:var(--gold)}.rcClear{padding:3px 7px;font-size:12px;background:none;border-color:transparent;color:var(--muted)}
+.rcBar{justify-content:space-between;margin:10px 0;color:var(--muted)}#rcScan{padding:12px 25px;font-size:15px}#rcScan:disabled{opacity:.6;cursor:default}
+.rcResult{margin:14px 0;border-radius:12px;background:var(--panel);border:1px solid var(--line);overflow:hidden}
+.rcHeading{background:#172231;justify-content:space-between;padding:12px 16px}.rcHeading .id{min-width:0}.rcHeading .id strong{font-size:16px}
+.rcRun{padding:16px;display:grid;align-items:center;gap:14px;grid-template-columns:1.3fr 1.2fr 1.2fr .85fr auto;border-top:1px solid var(--line)}
+.rcRun>div{min-width:0;overflow-wrap:anywhere}.rcStat strong{font-size:15px}.rcStat b{font-size:21px}.rcActions a{font-weight:bold;padding:7px 0}.rcActions{justify-content:flex-end}
+.rcResult details{padding:0;margin:0;background:none;border:0;border-top:1px solid var(--line)}.rcResult summary{padding:10px 16px;font-size:13px}.rcFlag{color:var(--up);font-size:12px}.rcSlot .rcIssue{color:var(--down);font-size:12px}.rcIssue:not(:empty){padding-top:8px}
+#roster button:focus-visible,#roster summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media(max-width:980px){#rcSlots{grid-template-columns:repeat(2,minmax(0,1fr))}.rcRun{grid-template-columns:repeat(2,minmax(0,1fr))}.rcActions{grid-column:1/-1;justify-content:flex-start}}
+@media(max-width:640px){#rcSlots{grid-template-columns:1fr;gap:8px}.rcSlot{padding:12px}.rcBar button{width:100%}.rcSlot select,.rcSlot input{font-size:16px}.rcSlot[data-ready=no] .rcTitle{min-height:24px;margin-bottom:4px}.rcSlot[data-ready=no] .rcNum{height:25px;width:25px;font-size:12px}.rcRun{gap:12px;padding:12px}.rcHeading{padding:12px}.rcSlot[data-ready=no] details{display:none}}
+
+.rcPicker{position:relative;min-width:0}.rcPicker input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.rcList{position:absolute;z-index:25;top:calc(100% + 6px);left:0;width:max(100%,185px);background:#101927;border:1px solid #736140;border-radius:9px;max-height:216px;overflow:auto;overscroll-behavior:contain;box-shadow:0 12px 30px #0009;padding:4px;color:#ebeff7;font-size:14px}
+.rcList>div{padding:9px;border-radius:5px}.rcList [role=option]{cursor:pointer}.rcList [aria-selected=true],.rcList [role=option]:hover{background:#32302b;color:var(--gold)}
 </style></head>
 <body><header><a class="brand" href="#" aria-label="ImDefild, back to top">IM<span>DEFILD</span><small>LOST ARK</small></a><nav class="social" aria-label="ImDefild links"><a href="https://www.youtube.com/@ImDefild" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.twitch.tv/imdefild" target="_blank" rel="noopener noreferrer">Twitch</a><a href="https://www.patreon.com/ImDefild" target="_blank" rel="noopener noreferrer">Patreon</a></nav></header>
 <main><section class="hero"><div class="label">Lost Ark &nbsp; / &nbsp; NA + EU &nbsp; • &nbsp; 26 Dec 2026</div><h1>Multi-Crit<br><span class="gold">vs. Blunt Thorn</span></h1><p>207 player performances beat last patch’s top quartile. Only <strong class="gold">46 broke its ceiling.</strong> See who pulled it off, what they equipped and how their spec changed at similar combat power.</p></section>
-<div class="stats" id="stats"></div><div class="jump"><a href="#finder">Build finder ↗</a><a href="#matched">Similar CP</a><a href="#personal">Build switches</a><a href="#specs">All specs</a><a href="#power">CP outliers</a><a href="#builds">MC vs. BT</a></div>
+<div class="stats" id="stats"></div><div class="jump"><a href="#roster">My roster</a><a href="#finder">Build finder ↗</a><a href="#matched">Similar CP</a><a href="#personal">Build switches</a><a href="#specs">All specs</a><a href="#power">CP outliers</a><a href="#builds">MC vs. BT</a></div>
+<section id="roster">
+<div class="flex"><div><div class="label">Roster checker &nbsp; / &nbsp; December 16–26</div><h2>Which builds are worth a look?</h2></div><div class="rcCount" id="rcCount">0 / 6 selected</div></div>
+<p>Pick up to six DPS characters. Find standout runs for your specs and see what each player equipped. Add your current setup to exclude it, or enter your own run for a direct comparison.</p>
+<div id="rcSlots"></div>
+<div class="rcBar"><span id="rcStatus" role="status" aria-live="polite"></span><button type="button" class="on" id="rcScan">Scan roster →</button></div>
+<div id="rcOutput"></div>
+<details class="rcNotes"><summary>How the roster check works</summary>
+<p>The scan uses the encounter records saved in this article. It does not read your game account. Roster selections stay in this browser when local storage is available.</p>
+<p>With class and spec alone, the benchmark is the previous patch’s 75th percentile across builds. It takes at least 20 old entries per bracket. A strong clear can come from the same setup you already use. Choosing your current node excludes that node. Choosing Multi-Crit excludes all Multi-Crit examples.</p>
+<p>Enter CP to find clears within 1% of your CP in the same 500 CP bracket. For a personal comparison, add the gate and your nDPS in millions. The clear must beat both your run and the old Q3 within that CP range. For example, enter 650 for 650m or 1200 for 1.2b.</p>
+<p>Only Blunt Thorn or non-BT runs with at least 5% recorded Multi-Crit qualify. A known same-character switch from BT also has to beat that character’s earlier comparable BT average. Verified switches within 1% CP appear first. Other clears provide build examples only. A high result against the old Q3 does not measure the effect of switching. Each group is sorted by nDPS gain against your chosen benchmark. These are individual examples. Party, gear and clear time can affect the result.</p></details>
+</section>
+
 <section><div class="label">01 &nbsp; / &nbsp; Dec 16–26 vs. Nov 18–Dec 16</div><div class="flex"><h2>Which specs gained nDPS?</h2><div class="buttons" id="views"><button class="on">Patch comparison</button><button>Launch highlights</button></div></div><p id="lead"></p><div id="podium" class="cards"></div><p class="hint" id="podHint">Shown here are the three largest increases among specs with all three raids represented and at least 30 matched current entries in total.</p><div id="highlights" hidden><div id="peaks" class="table"></div><button id="showPeaks" class="more"></button></div></section>
 <div class="label">Selected clears · Individual performance</div><div id="stars" class="stars"></div><p class="hint">Each column compares its selected clears with the previous spec median at similar CP. At least five clears across two encounters, with at least three player entries after grouping named characters. Multi-Crit requires 5% recorded MC here. These gains include player and gear differences.</p><section id="finder"><div class="label">02 &nbsp; / &nbsp; Build finder</div>
 <div class="flex"><h2>Who broke the previous ceiling?</h2><button onclick="download('finder')">CSV ↓</button></div>
@@ -51,10 +89,10 @@
 <p class="hint">46 player performances across 44 encounters beat the old ceiling. At least 20 earlier entries per band. Multi-Crit examples require at least 5% recorded MC without Blunt Thorn. Repeat performers cleared the benchmark in two or more logs with the same spec and path. These exceptional clears show what players achieved. Your own gain may differ.</p></section><section id="personal">
 <div class="label">03 &nbsp; / &nbsp; Same character · Same spec · Same encounter</div>
 <div class="flex"><h2>Blunt Thorn → Multi-Crit</h2><button onclick="download('switches')">CSV ↓</button></div>
-<p>Seven named characters had a comparable Blunt Thorn clear before the patch and at least 5% recorded Multi-Crit after it. Each comparison uses the character’s earlier Blunt Thorn average within 3% CP on that gate.</p>
-<article style="margin:18px 0" id="swStory"><div class="label">Loyal Companion · Same build, different results</div><h3>Daddyhawkl changed two things at once</h3><p>At 7,107 CP, Daddyhawkl ran Standing Striker instead of Blunt Thorn and replaced Hit Master with Adrenaline. The same setup beat their previous Cathedral G2 result but fell behind in Serca Nightmare G2.</p><div class="buttons" id="storyLinks"></div></article><div class="evidence" id="swSummary"></div>
+<p>Strict mode compares each Multi-Crit clear with the same character’s earlier Blunt Thorn runs on the same spec, gate and difficulty. Each earlier run must be within 1% CP before we average its nDPS. The wider view includes runs within 3% and flags larger gear differences.</p>
+<article style="margin:18px 0" id="swStory"><div class="label">Loyal Companion · Same build, different results</div><h3>Daddyhawkl gained 2.05% CP and changed builds</h3><p>After going from 6,964 to 7,107 CP, Daddyhawkl ran Standing Striker instead of Blunt Thorn and replaced Hit Master with Adrenaline. The same setup beat their previous Cathedral G2 result but fell behind in Serca Nightmare G2.</p><div class="buttons" id="storyLinks"></div></article><div class="evidence" id="swSummary"></div>
 <p class="hint">One character can appear on several gates. Gear, party buffs, balance changes and fight length can all affect nDPS. These selected runs cannot tell you how much switching alone adds.</p>
-<div class="buttons"><select id="swName" aria-label="Character"><option value="">All characters</option></select><select id="swGate" aria-label="Switch encounter"></select><select id="swOrder" aria-label="Switch order"><option>Group by character</option><option>Biggest gains</option><option>Biggest drops</option><option>Closest CP</option></select></div>
+<div class="buttons"><select id="swCP" aria-label="CP matching"><option>Strict · within 1% CP</option><option>Research · within 3% CP</option></select><select id="swName" aria-label="Character"><option value="">All characters</option></select><select id="swGate" aria-label="Switch encounter"></select><select id="swOrder" aria-label="Switch order"><option>Group by character</option><option>Biggest gains</option><option>Biggest drops</option><option>Closest CP</option></select></div>
 <p class="hint" id="swInfo"></p><div id="switches"></div>
 </section>
 <section id="matched">
@@ -128,16 +166,22 @@ function specDetail(z){
  s+='<button class="more" onclick="buildDetail(data['+data.indexOf(d)+'])">See build evidence ›</button>';modal(id(d),s)
 }
 let base=0,expanded=false,buildRows=[],gapMode=2,gapRows=[],gapExpanded=false;
+function closeCP(now,old){return old>0&&Math.abs(now-old)<=old*.01+1e-8}
+function tight(x,y){return x[0]===y[0]&&closeCP(x[5],y[5])}
+function cpTag(x,old){
+ const cp=mean(old.map(y=>y[5])),wide=old.some(y=>!tight(x,y))
+ return '<strong class="'+(wide?'gold':'rcFlag')+'">'+pct(delta(x[5],cp))+' CP</strong>'+(wide?'<small class="gold">Gear may affect this result</small>':'')
+}
 const logs=d=>d.logs.filter(x=>x[4]>=cut),early=d=>d.logs.filter(x=>x[4]<cut),onBT=x=>x[9]===bt,anon=x=>x[1].includes('#'),player=x=>x[1]+' '+x[2]+(anon(x)?' '+x[3]:''),same=(x,y)=>player(x)===player(y),comparable=(x,y)=>x[0]===y[0]&&Math.abs(x[5]/y[5]-1)<=.03;
 function baseline(d,x){
  if(!base){const b=d.bands.find(y=>y[0]===x[0]&&x[5]>=y[1]&&x[5]<y[1]+500&&y[2]>=3);return b?{value:b[3],text:fmt(b[2])+' earlier entries · '+range(b[1])+' CP',src:[]}:null}
- const g=early(d).filter(y=>comparable(x,y)&&(base!==2||same(x,y)));
- if(base===2&&!onBT(g[0]||[]))return null;
+ const g=early(d).filter(y=>base===2?same(x,y)&&tight(x,y):comparable(x,y));
+ g.sort((a,b)=>b[4]-a[4]);if(base===2&&!onBT(g[0]||[]))return null;
  const h=g.filter(onBT);
  return h.length?{value:mean(group(h,player).map(a=>mean(a.map(y=>y[7])))),text:h.length+' BT '+(h.length===1?'clear':'clears'),src:h}:null
 }
 function snapshot(d,x){
- const prev=early(d).find(y=>same(x,y)&&comparable(x,y)),mc=x[10]>0;
+ const prev=early(d).find(y=>same(x,y)&&tight(x,y)),mc=x[10]>0;
  return onBT(x)?(prev?(onBT(prev)?'Kept Blunt Thorn':'Moved to BT'):bt):mc?(prev&&onBT(prev)?'BT → Multi-Crit':'Multi-Crit'):'No MC recorded'
 }
 function pathScore(rows){
@@ -165,7 +209,7 @@ $('observed').innerHTML=coverage(recent).map(v=>'<span><strong>'+v+'</strong></s
 $('coverage').innerHTML='<p>Current deathless player entries with readable builds in '+uniq(recent.map(x=>x[3])).length+' checked logs. This sample includes anonymous teammates. Other includes non-BT runs without recorded Multi-Crit. The broader raid statistics do not give build totals.</p>'+uniq(recent.map(x=>x[0])).sort().map(g=>line([gate(g),...coverage(recent.filter(x=>x[0]===g))])).join('');
 function renderBuild(){
  let choice=$('path').value;
- $('buildNote').textContent=['The earlier spec median includes all builds. Current runs with recorded Multi-Crit or Blunt Thorn, compared with last patch’s median for the same spec, encounter and 500 CP band. These are individual examples from a smaller sample.','Each current run is compared with verified Blunt Thorn clears from last patch, within 3% CP on the same spec and encounter. Different players can qualify.','The same player used Blunt Thorn in their latest verified comparable earlier clear. Both columns use that player’s earlier Blunt Thorn average within 3% CP.'][base];
+ $('buildNote').textContent=['The earlier spec median includes all builds. Current runs with recorded Multi-Crit or Blunt Thorn, compared with last patch’s median for the same spec, encounter and 500 CP band. These are individual examples from a smaller sample.','Each current run is compared with verified Blunt Thorn clears from last patch, within 3% CP on the same spec and encounter. Different players can qualify.','The same player used Blunt Thorn in their latest verified comparable earlier clear. Both columns use that player’s earlier Blunt Thorn average within 1% CP.'][base];
  const sort=z=>['both','paired','shared'].includes(choice)?Math.max(z.mc??-Infinity,z.bt??-Infinity):z[choice]??-Infinity;
  buildRows=data.filter(d=>matches(d,'buildFind')).map(buildGroup).filter(z=>choice==='paired'?z.mcN&&z.btN:choice==='shared'?z.shared.length:true).sort((a,b)=>(choice==='both'?Number(b.mc!=null&&b.bt!=null)-Number(a.mc!=null&&a.bt!=null):0)||sort(b)-sort(a));
  const included=buildRows.filter(x=>x.entries.length),n=included.filter(x=>x.mc!=null&&x.bt!=null).length;
@@ -231,9 +275,9 @@ function gapDetail({d,v,old,diff,gap}){
  let out='<h3>'+gate(v.g)+'</h3><div class="stats"><strong class="gold">'+(100*gap/midpoint(old)).toFixed(2)+'% less CP · '+fmt(gap)+' points</strong><span>'+color(diff)+' nDPS</span></div>'+line(['Previous patch',priorCP(old)+' CP',dmg(old[3])+' median',old[2]+' entries',''])+line(['Current patch',(v.x?fmt(v.cp):range(v.b[1]))+' CP',dmg(v.n)+(v.x?' nDPS':' median'),v.x?esc(v.x[1]):v.count+' entries',v.x?loglink(v.x):'']);
  if(old.checked)out+='<h3>Checked encounter builds</h3><p>Five engravings checked · No Broken Bone · 0 Domination points in Ark Passive</p>'+[v.x,...old.checked].map(x=>'<details><summary>'+(x===v.x?'Current':'Prior')+' · '+esc(x[1])+' · '+fmt(x[5])+' CP · '+dmg(x[7])+' nDPS</summary><p>Crit / Spec / Swift points · '+x[11].join(' / ')+'</p><p>'+x[12].map(esc).join(' · ')+'</p>'+loglink(x)+'</details>').join('');
  if(v.x){
- let x=v.x,history=early(d).filter(y=>same(x,y)&&comparable(x,y));
+ let x=v.x,history=early(d).filter(y=>same(x,y)&&tight(x,y));
  out+='<p class="hint">'+snapshot(d,x)+' · '+x[9]+' · '+(x[10]??'—')+'% MC · '+dmg(x[6])+' DPS</p>'+logDetail(x)+'<h3>Personal baseline</h3>';
- out+=history.length?'<p>'+color(delta(x[7],mean(history.map(y=>y[7]))))+' vs. previous nDPS average within 3% CP.</p>'+history.map(y=>line([day(y[4]),fmt(y[5])+' CP',dmg(y[7]),y[9],loglink(y)])).join(''):'<p>No verified earlier clear for this player at similar CP.</p>';
+ out+=history.length?'<p>'+color(delta(x[7],mean(history.map(y=>y[7]))))+' vs. previous nDPS average within 1% CP.</p>'+history.map(y=>line([day(y[4]),fmt(y[5])+' CP',dmg(y[7]),y[9],loglink(y)])).join(''):'<p>No verified earlier clear for this player at similar CP.</p>';
  }else out+='<p class="hint">These are groups of clears. No individual player represents the median.</p>';
  if(!old.checked)out+='<h3>Same encounter by CP · unscreened</h3>'+d.bands.filter(b=>b[0]===v.g&&b[2]>=3).sort((a,b)=>a[1]-b[1]).map(b=>line([range(b[1]),'<small>Previous</small>'+dmg(b[3]),'<small>Current</small>'+dmg(b[5]),b[4]?color(delta(b[5],b[3])):'—',b[2]+' → '+b[4]])).join('');
  modal(id(d),out)
@@ -244,7 +288,7 @@ function download(tab){
 
  if(tab==='finder')rows=huntCSV();
  if(tab==='bands')rows=[['Spec','Gate','From CP','Prior n','Current n','Old median','New median','Old Q3','New Q3','Old ceiling','New ceiling','Median change %','Q3 change %','Ceiling change %'],...shownBands.map(({d,b})=>[d.s,gate(b[0]),b[1],b[2],b[4],b[3],b[5],b[6],b[7],b[8],b[9],delta(b[5],b[3]),delta(b[7],b[6]),b[8]?delta(b[9],b[8]):''])];
- if(tab==='switches')rows=[['Character','Region','Spec','Gate','Prior BT clears','Mean prior CP','Current CP','Prior mean nDPS','Current nDPS','Change %','Node','MC %','Earlier logs','Current log'],...swRows.map(({d,x,old,before,cp,change})=>[x[1],x[2],d.s,gate(x[0]),old.length,cp,x[5],before,x[7],change,x[9],x[10],old.map(y=>'https://lostark.bible/logs/'+y[3]).join(' '),'https://lostark.bible/logs/'+x[3]])];
+ if(tab==='switches')rows=[['Character','Region','Spec','Gate','Prior BT clears','Mean prior CP','Current CP','CP change %','CP match','Prior mean nDPS','Current nDPS','Change %','Node','MC %','Earlier logs','Current log'],...swRows.map(({d,x,old,before,cp,change})=>[x[1],x[2],d.s,gate(x[0]),old.length,cp,x[5],delta(x[5],cp),old.every(y=>tight(x,y))?'Within 1%':'Gear may affect result',before,x[7],change,x[9],x[10],old.map(y=>'https://lostark.bible/logs/'+y[3]).join(' '),'https://lostark.bible/logs/'+x[3]])];
  if(tab==='specs')rows=[['Class','Spec','Category','Average change %','Q3 change %','Raid and gate','CP from','CP below','Earlier entries','Earlier median nDPS','Current entries','Current median nDPS','Change %'],...displayed.flatMap(z=>[...(z.a.length?z.a:[null])].map(b=>[z.d.c,z.d.s,statusNames[z.status],z.score,z.q,...(b?[gate(b[0]),b[1],b[1]+500,...b.slice(2,6),delta(b[5],b[3])]:[])]))];
  if(tab==='builds')rows=[['Spec','Baseline','MC % change','BT % change','Current character','Gate','CP','Previous nDPS','Current nDPS','Change %','Node','MC rate %','Log'],...buildRows.flatMap(z=>(z.entries.length?z.entries:[null]).map(e=>[z.d.s,['Previous spec','Previous BT','Same player'][base],z.mc,z.bt,...(e?[e.x[1],gate(e.x[0]),e.x[5],e.prior.value,e.x[7],e.diff,e.x[9],e.x[10],'https://lostark.bible/logs/'+e.x[3]]:[])]))];
  if(tab==='gaps')rows=[['Spec','Gate','Earlier CP or band','Current CP','CP gap','Less CP %','Earlier median','Current nDPS','Change %','Log','Build screening','Prior logs'],...gapRows.map(({d,v,old,diff,gap})=>[d.s,gate(v.g),priorCP(old),v.x?v.cp:range(v.b[1]),gap,100*gap/midpoint(old),old[3],v.n,diff,v.x?'https://lostark.bible/logs/'+v.x[3]:'',old.checked?'Both sides checked':'Unscreened median',old.checked?.map(x=>'https://lostark.bible/logs/'+x[3]).join(' ')])];
@@ -256,7 +300,7 @@ $('methods').innerHTML=`<p>Snapshot collected December 26, 2026 from <a class="l
 <p>For each spec, we compare the same gate and difficulty in 500 CP bands across the full reported range. All difficulties use the same search settings, including Serca Hard and Belgardin Hard. No item-level limits or CP ceiling apply. A positive CP reading is required for matching. Each side needs at least three entries per band. We calculate (current median ÷ previous median − 1) × 100 and weight each band by the smaller entry count. Gate and difficulty combinations receive equal weight within a raid, then each represented raid receives equal weight. The score is an average of percentage changes in medians. Upper quartiles use the same calculation with the 75th percentile.</p>
 <p>Specs with fewer than ten current matched entries are shown separately. If no band has three per side, the limited-data estimate uses bands with two per side. Unavailable results are left blank. Rankings use unrounded scores. Lost Ark Bible filters out flagged buses and unusual runs. The broad rankings and spec medians cannot be screened for deaths, Broken Bone or Domination. Individual log samples require five recorded engravings and 40 first-row Evolution points. They exclude Broken Bone and any points in <a class="link" href="https://lostark.wiki/database/ark-passive/domination-1010300">Domination</a>. Incidental stats from other sources are outside this check.</p>
 <p>The launch highlights preserve the original December 18 examples for these raids. The build finder includes later clears as well. Only groups with death checks and encounter records for every player are included. Each group uses a 3% CP window around its current anchor. These selected examples are separate from the overall rankings.</p><p>Individual clears use the ranking nDPS when the encounter, spec, gate and DPS match. Otherwise the encounter nDPS is scaled from whole seconds to the full fight duration in milliseconds. The build sample uses ${fmt(uniq(data.flatMap(d=>d.logs.map(y=>y[3]))).length)} distinct encounters with eligible player entries. The search includes public histories, teammates and top encounters. Additional current logs were selected for possible CP outliers and missing builds. That selection affects build examples and CP outliers. The overall spec rankings use the wider raid statistics. Of the 44 ceiling-breaker log pages, 39 reopened during follow-up checks. Five rely on saved records and are marked in their details. The original log review excluded recorded deaths, flagged buses, unusual logs and contradictory nodes. Observed MC counts include positive MC without Blunt Thorn. The default comparison, build finder and switch view require at least 5% MC. A small MC rate can be incidental. Non-BT clears with zero or missing MC are outside both paths.</p>
-<p>Anonymous entries count separately and cannot establish a personal switch. Build gains average each character’s change within an encounter, then each gate and difficulty within a raid, then each raid. The previous-spec baseline uses the previous patch’s median for the same CP band with at least three entries. Previous BT uses the equal-player mean of checked BT clears within 3% CP. Same player also requires the latest comparable verified earlier run to use BT. A personal switch label always refers to the same named player. These examples cannot isolate the effect of a build. <a class="link" href="https://www.playlostark.com/en-us/game/releases/crit-the-halls" target="_blank" rel="noopener">December balance notes</a></p>
+<p>Anonymous entries count separately and cannot establish a personal switch. Build gains average each character’s change within an encounter, then each gate and difficulty within a raid, then each raid. The previous-spec baseline uses the previous patch’s median for the same CP band with at least three entries. Previous BT uses the equal-player mean of checked BT clears within 3% CP. Same player uses a tighter 1% CP limit per clear and requires the latest comparable verified earlier run to use BT. A personal switch label always refers to the same named player. These examples cannot isolate the effect of a build. <a class="link" href="https://www.playlostark.com/en-us/game/releases/crit-the-halls" target="_blank" rel="noopener">December balance notes</a></p>
 <p>CP comparisons require at least 10% less CP and equal or higher current nDPS. Checked logs use the previous sample’s median CP and median nDPS. Unscreened views use band midpoints. Each spec and encounter appears once, using the best comparison for the selected sort. The default ranks by percentage less CP, then by nDPS gain. A selected outlier may be much stronger than a typical player.</p>`;
 
 const previousGroups=[["Asura's Path", [[["Acaitama", "PfKCRrf"]], [["Brakeher", "CcekE2Y"], ["Acaitama", "4uEOivC"], ["Brakeher", "Y7Tpa44"]]], 25.584656182630017], ["Time to Hunt", [[["Vlre", "4uRBHvC"]], [["Vlre", "CclM42Y"], ["Hurp", "gQ3B1Do"]]], 19.195473615590153], ["Barrage Enhancement", [[["Razdzihow", "kUAzm6c"]], [["Razdzihow", "aV8bnRm"], ["Razdzihow", "3qJA2S2"]]], 19.130247157655145], ["Time to Hunt", [[["Vlre", "UaGixmR"]], [["Vlre", "cK2S9bn"], ["Hurp", "vurugCz"]]], 18.542941580220607], ["Supreme Art", [[["Leichthand", "Y7oFu44"]], [["Leichthand", "xZQJufY"], ["Leichthand", "TBHb9Gl"]]], 16.061406147426418], ["Barrage Enhancement", [[["Razdzihow", "GQb8Lgi"]], [["Razdzihow", "QxEG3Pm"], ["Razdzihow", "H6IO2F0"]]], 15.326189992679451], ["Order of the Emperor", [[["G\u00e2mbl\u00eeng\u00e2dd\u00ee\u00e7t", "kUAzm6c"]], [["G\u00e2mbl\u00eeng\u00e2dd\u00ee\u00e7t", "BXZJjQp"], ["Tellmeimprettyxd", "t5GJtjU"]]], 14.274421490282885], ["Order of the Emperor", [[["Somine", "Qx09fPm"]], [["Somine", "xZ5qlfY"], ["Somine", "BAcGeQp"]]], 11.563440348257338], ["Wind Fury", [[["Seosshomaru", "qLFHghc"]], [["Seosshomaru", "aVOwURm"], ["Seosshomaru", "Cc3Bw2Y"]]], 10.191594322503072], ["Wind Fury", [[["Seosshomaru", "TBurbGl"]], [["Seosshomaru", "TBy0HGl"], ["Seosshomaru", "oTx4WyR"]]], 9.46669662358599], ["Supreme Art", [[["Leichthand", "uHGtdNO"]], [["Leichthand", "FtcwCKw"], ["Leichthand", "vNSABCz"]]], 9.316168716837092], ["Death Strike", [[["Nubmikey", "UaGixmR"]], [["Nubmikey", "cK2S9bn"], ["Nubmikey", "qLvNrhc"]]], 8.08425486153479], ["Surge", [[["Legendarymember", "FtQehKw"]], [["Legendarymember", "gPIRNDo"], ["Legendarymember", "npZ823f"]]], 6.732729418776806], ["Pinnacle", [[["Lietomeee", "aVYxqRm"]], [["Lietomeee", "BXDzdQp"], ["Lietomeee", "Qx3sSPm"], ["Lietomeee", "kbr9A6c"]]], 6.367258022109357], ["Predator", [[["Lxpxy", "9ywQ5pv"]], [["Lxpxy", "Uak8PmR"], ["Lxpxy", "Pfk7Rrf"]]], 6.351952357385349], ["Evolutionary Legacy", [[["Hoyeah", "PfRtRrf"]], [["Hoyeah", "6m0LVtb"], ["Hoyeah", "QxkaxPm"]]], 5.9432195495226825], ["Order of the Emperor", [[["Somine", "rzRhAWt"]], [["Somine", "7epreuM"], ["Somine", "6UB0ytb"]]], 5.3858572975879815], ["Wind Fury", [[["Seosshomaru", "BX006Qp"]], [["Seosshomaru", "pITc9q0"], ["Seosshomaru", "FtIdnKw"]]], 4.914511640296948], ["Drizzle", [[["Brellaspot", "1SCy6o7"]], [["Brellaspot", "ShMtyTM"], ["Brellaspot", "zJ5uni4"]]], 4.794030298781138], ["Surge", [[["Legendarymember", "0sretar"]], [["Legendarymember", "zJr8si4"], ["Legendarymember", "1SzSso7"]]], 4.237593534184514], ["Order of the Emperor", [[["Tellerpookie", "QxaOXPm"]], [["Tellerpookie", "Qx6CSPm"], ["Tellerpookie", "PfYvhrf"]]], 4.148789788841922], ["Death Strike", [[["Bean\u00fct", "3qNxNS2"]], [["Bean\u00fct", "kUKqn6c"], ["Bean\u00fct", "jODNBsl"]]], 3.5306636788248635], ["Wind Fury", [[["Seosshomaru", "jOzXFsl"]], [["Seosshomaru", "BXDbeQp"], ["Seosshomaru", "UaBxhmR"]]], 2.0940929774558414], ["Wind Fury", [[["Seosshomaru", "Ig62OLm"]], [["Seosshomaru", "Rn8wmM8"], ["Seosshomaru", "oTieEyR"]]], 1.5669217651052225], ["Lone Knight", [[["Shieldshock", "QxaOXPm"]], [["Shieldshock", "b060SUS"], ["Shieldshock", "CNh1S2Y"], ["Shieldshock", "Sq8pPTM"]]], 1.0751690321230578], ["Control", [[["Sepong", "3qNXuS2"]], [["Sepong", "aVOwURm"], ["Sepong", "Cc3Bw2Y"], ["Sepong", "130DHo7"]]], 0.8247612805251769], ["Lone Knight", [[["Shieldshock", "kUXrk6c"]], [["Shieldshock", "IghZDLm"], ["Shieldshock", "Sq27yTM"], ["Shieldshock", "RVtVZM8"]]], 0.6621915902831343], ["Mayhem", [[["Evilllcm", "2bAJCko"], ["Evilldoermp", "s8fG9V8"]], [["Evilllcm", "V9Fw8nD"], ["Evilllcm", "hL5P3Bo"], ["Evilcm", "hLmUyBo"]]], 0.47953045079611734]];
@@ -328,7 +372,7 @@ for(const d of data)for(const x of logs(d)){
  if(!onBT(x)&&!(x[10]>=5))continue;
  const band=d.bands.find(y=>y[0]===x[0]&&y[2]>=20&&x[5]>=y[1]&&x[5]<y[1]+500);
  if(!band||x[7]<=band[6])continue;
- const src=early(d).filter(y=>same(x,y)&&comparable(x,y)).sort((a,b)=>b[4]-a[4]);
+ const src=early(d).filter(y=>same(x,y)&&tight(x,y)).sort((a,b)=>b[4]-a[4]);
  candidates.push({x,d,band,over:delta(x[7],band[8]),src,vs:delta(x[7],band[6]),gain:delta(x[7],band[3]),personal:src.length?delta(x[7],mean(src.map(y=>y[7]))):null})
 }
 for(let z of candidates){
@@ -343,7 +387,7 @@ function huntDetail(z){
  let {x,d,src,vs,gain,band,again,personal}=z;
  let s='<h3>'+esc(x[1])+' · '+gate(x[0])+' · '+stamps(x)+'</h3><div class="stats"><strong>'+fmt(x[5])+' CP</strong><strong class="up">'+dmg(x[7])+' nDPS</strong><span>'+dmg(x[6])+' DPS</span><span>'+duration(x[8])+'</span>'+loglink(x,'Full encounter ↗')+'</div>';
  s+='<h3>'+snapshot(d,x)+'</h3>'+buildBits(x)+'<h3>Previous patch · '+range(band[1])+' CP</h3><p>'+fmt(band[2])+' entries · Median '+dmg(band[3])+' ('+color(gain)+') · Q3 '+dmg(band[6])+' ('+color(vs)+')</p>';s+=line(['Ceiling',dmg(band[8]),color(z.over),'Current ceiling',dmg(band[9])])+bandTable(band);
- if(src.length)s+='<h3>'+color(personal)+' vs. this character’s prior average across builds</h3><p>Same encounter and spec, within 3% CP.</p>'+src.map(showRow).join('');
+ if(src.length)s+='<h3>'+color(personal)+' vs. this character’s prior average across builds</h3><p>Same encounter and spec, within 1% CP. '+cpTag(x,src)+'</p>'+src.map(showRow).join('');
  if(again.length)s+='<h3>More clears over Q3 on this path</h3>'+again.map(v=>line([gate(v.x[0])+'<small>'+stamps(v.x)+'</small>',fmt(v.x[5])+' CP',dmg(v.x[7])+' nDPS',color(v.vs)+' vs. Q3',loglink(v.x)])).join('');
  if(['4ubsyvC','FtQehKw','oT3kRyR','BXH4uQp','xZwCYfY'].includes(x[3]))s+='<p class="notice">The source page was unavailable during the follow-up check. This entry uses the previously saved encounter record.</p>';
  s+='<p class="hint">No recorded death, Broken Bone or Domination allocation. The historical benchmark covers all builds. Other balance changes, gear and clear speed can affect the result.</p>';
@@ -386,13 +430,14 @@ function changeCell(p){
  let w=Math.min(50,Math.abs(p)*1.5)
  return color(p)+'<span aria-hidden="true" class="deltaTrack"><i style="left:'+(p<0?50-w:50)+'%;width:'+w+'%;background:var(--'+(p<0?'down':'up')+')"></i></span>'
 }
-const personalRows=data.flatMap(d=>logs(d).flatMap(x=>{
+const makeSwitchRows=match=>data.flatMap(d=>logs(d).flatMap(x=>{
  if(anon(x)||onBT(x)||!(x[10]>=5))return []
- let prev=early(d).filter(y=>same(x,y)&&comparable(x,y)).sort((a,b)=>b[4]-a[4])
+ let prev=early(d).filter(y=>same(x,y)&&match(x,y)).sort((a,b)=>b[4]-a[4])
  if(!prev.length||!onBT(prev[0]))return []
  const old=prev.filter(onBT),before=mean(old.map(y=>y[7])),cp=mean(old.map(y=>y[5]))
  return [{d,x,old,before,cp,change:delta(x[7],before)}]
 })).sort((a,b)=>b.change-a.change)
+const personalRows=makeSwitchRows(comparable),strictRows=makeSwitchRows(tight)
 $('storyLinks').innerHTML=personalRows.map((z,i)=>['GQb8Lgi','zJnTZi4'].includes(z.x[3])&&z.x[1]==='Daddyhawkl'?'<button onclick="switchDetail('+i+',true)">'+gate(z.x[0])+' &nbsp; '+color(z.change)+' ›</button>':'').join('')
 const characters=uniq(personalRows.map(z=>player(z.x))).sort()
 $('swName').innerHTML+=characters.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('')
@@ -402,11 +447,16 @@ function switchDetail(i,story=false){
  let {d,x,old,before,cp,change}=(story?personalRows:swRows)[i]
  const compareEng=y=>{let removed=y[12].filter(e=>!x[12].includes(e)),added=x[12].filter(e=>!y[12].includes(e));return '<small>'+stamps(y)+' · '+(removed.length||added.length?esc(removed.join(' + '))+' → '+esc(added.join(' + ')):'Same engravings')+'</small>'}
  const load=y=>'<div><strong>'+millions(y[7])+'</strong> nDPS <small>'+stamps(y)+' · '+fmt(y[5])+' CP · '+duration(y[8])+'</small>'+buildBits(y)+loglink(y,'Encounter ↗')+'</div>'
- modal(id(d,x[1]+' · '+x[2]),'<h3>'+gate(x[0])+' · '+color(change)+'</h3><p>'+millions(before)+' → '+millions(x[7])+' nDPS · '+pct(delta(x[5],cp))+' CP vs. prior average</p><div class="loadPair"><div><h3>Before · Blunt Thorn</h3>'+old.map(load).join('<hr>')+'</div><div><h3>After · Multi-Crit</h3>'+load(x)+'</div></div><h3>Engraving changes</h3>'+old.map(compareEng).join('<br>')+'<p class="hint">The baseline is the mean of '+old.length+' comparable earlier BT '+(old.length===1?'clear':'clears')+'. Each stat spread is shown as Crit / Specialization / Swiftness. MC is only meaningful after the December 16 patch.</p>')
+ modal(id(d,x[1]+' · '+x[2]),'<h3>'+gate(x[0])+' · '+color(change)+'</h3><p>'+millions(before)+' → '+millions(x[7])+' nDPS · '+cpTag(x,old)+' vs. prior average</p><div class="loadPair"><div><h3>Before · Blunt Thorn</h3>'+old.map(load).join('<hr>')+'</div><div><h3>After · Multi-Crit</h3>'+load(x)+'</div></div><h3>Engraving changes</h3>'+old.map(compareEng).join('<br>')+'<p class="hint">The baseline is the mean of '+old.length+' comparable earlier BT '+(old.length===1?'clear':'clears')+'. Each stat spread is shown as Crit / Specialization / Swiftness. MC is only meaningful after the December 16 patch.</p>')
 }
 function showSwitch(){
  let order=$('swOrder').selectedIndex
- swRows=personalRows.filter(({x})=>(!$('swName').value||player(x)===$('swName').value)&&(!$('swGate').value||x[0]===$('swGate').value))
+ const wide=$('swCP').selectedIndex===1,pool=wide?personalRows:strictRows
+ $('swStory').hidden=!wide
+ const selected=$('swName').value,names=uniq(pool.map(z=>player(z.x))).sort()
+ $('swName').innerHTML='<option value="">All characters</option>'+names.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('')
+ $('swName').value=names.includes(selected)?selected:''
+ swRows=pool.filter(({x})=>(!$('swName').value||player(x)===$('swName').value)&&(!$('swGate').value||x[0]===$('swGate').value))
  let diff=z=>Math.abs(delta(z.x[5],z.cp))
  swRows.sort((a,b)=>[player(a.x).localeCompare(player(b.x))||a.x[0].localeCompare(b.x[0]),b.change-a.change,a.change-b.change,diff(a)-diff(b)][order])
  let swGroups=group(swRows,z=>player(z.x))
@@ -415,11 +465,11 @@ function showSwitch(){
  let body=swRows.map(({d,x,old,before,cp,change},i)=>{
  let g=swGroups.find(a=>player(a[0].x)===player(x)),up=g.filter(z=>z.change>0).length
  let title=!order&&(!i||!same(swRows[i-1].x,x))?'<div class="swGroup"><strong>'+esc(x[1])+' · '+esc(x[2])+'</strong><small>'+up+' higher · '+(g.length-up)+' lower</small></div>':''
- return title+'<button class="auditGrid sw" onclick="switchDetail('+i+')">'+id(d,order?x[1]+' · '+x[2]:d.c)+'<div>'+gate(x[0])+'<small>'+stamps(x)+'</small></div><div><span class="metricLabel">Before · BT</span><strong>'+millions(before)+'</strong><small>'+fmt(cp)+' CP · '+old.length+' prior</small></div><div><span class="metricLabel">After · MC</span><strong>'+millions(x[7])+'</strong><small>'+fmt(x[5])+' CP · '+x[10]+'% MC</small><small>'+esc(x[9])+'</small></div><div><span class="metricLabel">Change</span>'+changeCell(change)+'<small>'+pct(delta(x[5],cp))+' CP</small></div></button>'
+ return title+'<button class="auditGrid sw" onclick="switchDetail('+i+')">'+id(d,order?x[1]+' · '+x[2]:d.c)+'<div>'+gate(x[0])+'<small>'+stamps(x)+'</small></div><div><span class="metricLabel">Before · BT</span><strong>'+millions(before)+'</strong><small>'+fmt(cp)+' CP · '+old.length+' prior</small></div><div><span class="metricLabel">After · MC</span><strong>'+millions(x[7])+'</strong><small>'+fmt(x[5])+' CP · '+x[10]+'% MC</small><small>'+esc(x[9])+'</small></div><div><span class="metricLabel">Change</span>'+changeCell(change)+'<small>'+cpTag(x,old)+'</small></div></button>'
  }).join('')
  $('switches').innerHTML=body?'<div class="auditBox">'+headGrid(['Spec','Encounter','BT · nDPS','MC · nDPS','Change'],'sw')+body+'</div>':empty
 }
-$('swName').onchange=$('swOrder').onchange=$('swGate').onchange=showSwitch;showSwitch()
+$('swCP').onchange=$('swName').onchange=$('swOrder').onchange=$('swGate').onchange=showSwitch;showSwitch()
 const paired=[],broad=[]
 for(let d of data)for(let b of d.bands){
  if(Math.min(b[2],b[4])>=3)broad.push({d,b})
@@ -461,5 +511,194 @@ function showBands(){
 }
 bind('scope',i=>{wide=!!i;$('ms').options[0].disabled=wide;$('ms').selectedIndex=wide?1:0;showBands()})
 $('mq').oninput=$('mg').onchange=$('ms').onchange=$('direction').onchange=$('sample').onchange=showBands;showBands()
+
+const rcKey='imdefild.roster.dec26.v1',rcClasses=uniq(data.map(d=>d.c)).sort(),rcNodes=['Multi-Crit','Blunt Thorn','Standing Striker','MP Furnace','Supersonic Breakthrough']
+const rcBlank=()=>({c:'',s:'',node:'',cp:'',g:'',nd:''})
+let rcData=Array.from({length:6},rcBlank),rcFound=[],rcStored=true
+try{
+ const saved=JSON.parse(localStorage.getItem(rcKey)||'[]')
+ rcData=rcData.map((v,i)=>{
+  const o=saved[i]
+  if(!o||!rcClasses.includes(o.c))return v
+  v.c=o.c
+  if(data.some(d=>d.c===o.c&&d.s===o.s))v.s=o.s
+  if(rcNodes.includes(o.node))v.node=o.node
+  if(keys.includes(o.g))v.g=o.g
+  for(let k of ['nd','cp'])if(typeof o[k]==='string'&&/^\d{1,7}(\.\d{1,6})?$/.test(o[k]))v[k]=o[k]
+  return v
+ })
+}catch{rcStored=false}
+const rcSpec=v=>data.find(d=>d.c===v.c&&d.s===v.s)
+function rcOpts(list,chosen,first,label=x=>x){
+ return '<option value="">'+first+'</option>'+list.map(k=>'<option value="'+esc(k)+'"'+(k===chosen?' selected':'')+'>'+esc(label(k))+'</option>').join('')
+}
+function rcName(c){return c==='Guardianknight'?'Guardian Knight':c}
+function rcMatches(q){
+ const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'')
+ q=norm(q)
+ const rank=c=>norm(c)===q?0:norm(c).startsWith(q)?1:2
+ return rcClasses.filter(c=>norm(c).includes(q)).sort((a,b)=>rank(a)-rank(b))
+}
+function rcPicker(i,c){
+ return '<div class="rcPicker"><label for="rcClass'+i+'">Class</label><input id="rcClass'+i+'" aria-label="Character '+(i+1)+' class" role="combobox" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-expanded="false" aria-controls="rcList'+i+'" placeholder="Type class..." value="'+esc(rcName(c))+'" onfocus="this.select();rcSuggest('+i+',true)" onclick="if(this.getAttribute(\'aria-expanded\')===\'false\')rcSuggest('+i+',true)" oninput="rcSuggest('+i+')" onkeydown="rcKeyPick(event,'+i+')" onblur="rcHide('+i+')" /><div class="rcList" role="listbox" id="rcList'+i+'" hidden onmousedown="event.preventDefault()"></div></div>'
+}
+function rcHide(i){
+ const el=$('rcClass'+i)
+ el.value=rcName(rcData[i].c)
+ el.setAttribute('aria-expanded','false')
+ el.removeAttribute('aria-activedescendant')
+ $('rcList'+i).hidden=true
+}
+function rcSuggest(i,all=false){
+ const el=$('rcClass'+i),box=$('rcList'+i)
+ box.itemsList=rcMatches(all?'':el.value)
+ box.innerHTML=box.itemsList.map((c,j)=>'<div id="rcOpt'+i+'-'+j+'" role="option" onclick="rcChoose('+i+','+j+')">'+esc(rcName(c))+'</div>').join('')||'<div>No matching class</div>'
+ box.hidden=false
+ el.setAttribute('aria-expanded','true')
+ rcMark(i,all?Math.max(0,box.itemsList.indexOf(rcData[i].c)):0)
+}
+function rcMark(i,j){
+ const el=$('rcClass'+i),box=$('rcList'+i)
+ box.activeIndex=j
+ el.removeAttribute('aria-activedescendant')
+ if(!box.itemsList.length)return
+ Array.from(box.children).forEach((opt,n)=>opt.setAttribute('aria-selected',String(n===j)))
+ const opt=box.children[j]
+ el.setAttribute('aria-activedescendant',opt.id)
+ if(opt.offsetTop<box.scrollTop)box.scrollTop=opt.offsetTop
+ if(opt.offsetTop+opt.offsetHeight>box.scrollTop+box.clientHeight)box.scrollTop=opt.offsetTop+opt.offsetHeight-box.clientHeight
+}
+function rcChoose(i,j){
+ const c=$('rcList'+i).itemsList[j]
+ if(!c)return
+ rcHide(i)
+ if(rcData[i].c!==c){
+  const specs=data.filter(d=>d.c===c)
+  rcData[i]={...rcBlank(),c,s:specs.length===1?specs[0].s:''}
+  $('rcClass'+i).closest('[data-slot]').outerHTML=rcSlot(i)
+  rcRefresh(true)
+ }
+ $('rcSlots').querySelector('[data-slot="'+i+'"] [data-key="s"]').focus({preventScroll:true})
+}
+function rcKeyPick(e,i){
+ if(e.isComposing)return
+ const b=$('rcList'+i)
+ if(e.key==='Escape'){e.preventDefault();rcHide(i);return}
+ if(e.key==='Tab'&&!e.shiftKey&&!b.hidden&&b.itemsList.length===1){e.preventDefault();rcChoose(i,0);return}
+ if(!['ArrowDown','ArrowUp','Enter'].includes(e.key))return
+ e.preventDefault()
+ if(b.hidden){rcSuggest(i,true);return}
+ if(e.key==='Enter'){rcChoose(i,b.activeIndex);return}
+ const n=b.itemsList.length
+ if(n)rcMark(i,(b.activeIndex+(e.key==='ArrowDown'?1:-1)+n)%n)
+}
+
+function rcSlot(i,open=false){
+ const v=rcData[i],d=rcSpec(v),specs=data.filter(z=>z.c===v.c).map(z=>z.s),num=String(i+1).padStart(2,'0')
+ const field=(k,name,options)=>'<label>'+name+'<select data-key="'+k+'" aria-label="Character '+(i+1)+' '+name+'" '+(k==='s'&&!v.c?'disabled':'')+'>'+options+'</select></label>'
+ const entry=(k,name,example)=>'<label>'+name+'<input data-key="'+k+'" aria-label="Character '+(i+1)+' '+name+'" type="text" inputmode="decimal" maxlength="12" value="'+esc(v[k])+'" placeholder="'+example+'"></label>'
+ return '<div class="rcSlot" data-slot="'+i+'" data-ready="'+(d?'yes':'no')+'"><div class="rcTitle">'+(d?'<img src="'+d.i+'" alt="">':'<span class="rcNum">'+num+'</span>')+'<strong>'+(d?'<small>Character '+num+'</small>'+esc(d.s):'Character '+num)+'</strong>'+(v.c?'<button class="rcClear" data-clear="'+i+'" aria-label="Clear character '+num+'">Clear</button>':'')+'</div><div class="rcFields">'+rcPicker(i,v.c)+field('s','Spec',rcOpts(specs,v.s,'Choose spec'))+'</div><details '+(open||v.node||v.g||v.cp||v.nd?'open':'')+'><summary>My build &amp; run · Optional</summary><div class="rcOptional">'+field('node','Current setup',rcOpts(rcNodes,v.node,'Any setup'))+entry('cp','Combat Power','e.g. 7500')+field('g','Raid &amp; gate',rcOpts(keys,v.g,'All encounters',gate))+entry('nd','nDPS (millions)','e.g. 650')+'</div></details><div role="alert" class="rcIssue" id="rcIssue'+i+'"></div></div>'
+}
+function rcNum(val){return Number(String(val).trim().replace(',','.'))}
+function rcError(v){
+ if(!v.c)return ''
+ if(!rcSpec(v))return 'Select a specialization.'
+ for(const [k,n] of [['cp','CP'],['nd','nDPS']])if(v[k]&&(!/^\d+(?:[.,]\d+)?$/.test(v[k].trim())||!(rcNum(v[k])>0)))return 'Enter a positive '+n+' value without thousands separators.'
+ if(v.nd&&(!v.cp||!v.g))return 'Add your CP and select the gate for this run.'
+ return ''
+}
+const rcPass=(value,ref)=>Number.isFinite(ref)&&ref>0&&value*100>=ref*103
+function rcFind(v,coverage=false){
+ const d=rcSpec(v)
+ if(!d||rcError(v))return []
+ const cp=rcNum(v.cp),personal=rcNum(v.nd)*1e6
+ let list=[]
+ for(let z of candidates){
+  let {x,band,src}=z
+  if(z.d!==d||(v.g&&v.g!==x[0]))continue
+  if(['4ubsyvC','FtQehKw','oT3kRyR','BXH4uQp','xZwCYfY'].includes(x[3]))continue
+  if(cp&&(cp<band[1]||cp>=band[1]+500))continue
+  if(cp&&!closeCP(x[5],cp))continue
+  const switched=!onBT(x)&&src.length>0&&onBT(src[0])
+  if(!switched&&early(d).some(y=>same(x,y)&&x[0]===y[0]&&onBT(y)!==onBT(x)))continue
+  if(coverage)return [z]
+  if(v.node==='Multi-Crit'?!onBT(x):v.node===x[9])continue
+  if(!rcPass(x[7],band[6])||personal&&!rcPass(x[7],personal))continue
+  const prior=switched?src.filter(onBT):[],before=prior.length?mean(prior.map(y=>y[7])):null
+  if(switched&&!rcPass(x[7],before))continue
+  let ref=personal||band[6]
+  list.push({z,ref,gain:delta(x[7],ref),before,prior,personal,cp})
+ }
+ return list.sort((a,b)=>Number(!!b.before)-Number(!!a.before)||b.gain-a.gain||b.z.band[2]-a.z.band[2])
+}
+function rcInspect(i,j){
+ let {z,ref,gain,prior,before,personal}=rcFound[i][j],{x,d,band}=z
+ let info='<div class="stats">'+color(gain)+' vs. '+(personal?'your run':'previous Q3')+' · '+millions(ref)+' → '+millions(x[7])+' nDPS</div>'
+ info+='<p>'+gate(x[0])+' · '+stamps(x)+' · '+fmt(x[5])+' CP · '+duration(x[8])+' · '+loglink(x,'Open full run ↗')+'</p>'
+ info+='<div class="loadPair"><div><h3>'+esc(x[1])+' · '+esc(x[2])+'</h3>'+buildBits(x)+'</div><div><h3>Previous patch · '+range(band[1])+' CP</h3><p>'+fmt(band[2])+' entries · All builds</p>'+[['Median',3],['Q3',6],['Ceiling',8]].map(([label,k])=>'<p>'+label+' · '+millions(band[k])+' '+color(delta(x[7],band[k]))+'</p>').join('')+'</div></div>'
+ if(before)info+='<h3>Same character · '+color(delta(x[7],before))+' vs. earlier BT</h3><p>Prior BT average '+millions(before)+' nDPS on this gate, within 1% CP. '+cpTag(x,prior)+'</p>'+prior.map(y=>showRow(y)+buildBits(y)).join('')
+ info+='<p class="hint">This is a recorded clear, not a prediction of your damage. Only the displayed Evolution node, stat points and engravings were saved.</p>'
+ modal(id(d,'Roster · Character '+(i+1)),info)
+}
+function rcRun(r,i,j){
+ const {z,ref,gain,before,personal}=r,{x}=z
+ return '<div class="rcRun"><div class="rcStat"><strong>'+esc(x[1])+'</strong><small>'+gate(x[0])+' · '+stamps(x)+'</small></div><div class="rcStat"><strong class="gold">'+esc(x[9])+'</strong><small>'+fmt(x[5])+' CP · '+(onBT(x)?'BT':x[10]+'% MC')+'</small>'+(r.cp?'<small>'+pct(delta(x[5],r.cp))+' CP vs. you</small>':'')+(before?'<small>vs. prior BT · '+pct(delta(x[7],before))+' nDPS · '+pct(delta(x[5],mean(r.prior.map(y=>y[5]))))+' CP</small>':'')+'</div><div class="rcStat"><strong>'+millions(ref)+' → '+millions(x[7])+'</strong><small>'+(personal?'Your run':'Old Q3')+' → recorded nDPS</small></div><div class="rcStat">'+color(gain)+'<small>'+(personal?'vs. your run':'vs. old Q3')+'</small></div><div class="rcActions"><button onclick="rcInspect('+i+','+j+')">View build</button>'+loglink(x,'Run ↗')+'</div></div>'
+}
+function rcRefresh(save=false){
+ if(save)try{localStorage.setItem(rcKey,JSON.stringify(rcData));rcStored=true}catch{rcStored=false}
+ const count=rcData.filter(rcSpec).length
+ $('rcCount').textContent=count+' / 6 selected'
+ $('rcOutput').innerHTML='';rcFound=[]
+ $('rcScan').disabled=!rcData.some(v=>v.c)
+ $('rcStatus').textContent=(count?'Ready to check '+count+' of 6 slots.':'Choose a class and spec to start.')+(rcStored?'':' Browser saving unavailable.')
+}
+function rcScanRoster(){
+ let checked=0,hits=0,invalid=0
+ rcFound=rcData.map((v,i)=>{
+  let error=rcError(v)
+  $('rcIssue'+i).textContent=error
+  if(error)invalid++
+  if(!rcSpec(v)||error)return []
+  checked++
+  let r=rcFind(v)
+  if(r.length)hits++
+  return r
+ })
+ $('rcStatus').textContent=checked+' checked · '+hits+' with matches'+(invalid?' · '+invalid+' incomplete':'')+(checked&&!hits?' · No new build suggestions.':'')
+ $('rcOutput').innerHTML=rcFound.map((rows,i)=>{
+  if(!rows.length){
+   const v=rcData[i],spec=rcSpec(v)
+   if(!spec||rcError(v))return ''
+   const msg=rcFind(v,true).length?'Keep your current build':'Not enough comparable runs'
+   return '<div class="rcResult"><div class="rcHeading">'+id(spec,'Slot '+(i+1)+' &middot; '+spec.c)+'<strong>'+msg+'</strong></div></div>'
+  }
+  let d=rcSpec(rcData[i]),first=rows[0]
+  return '<div class="rcResult"><div class="rcHeading">'+id(d,'Slot '+(i+1)+' · '+d.c)+'<small>'+(first.before?'<span class="rcFlag">Same character · '+pct(delta(first.z.x[7],first.before))+' vs. prior BT · '+pct(delta(first.z.x[5],mean(first.prior.map(y=>y[5]))))+' CP</span>':rcData[i].node?'Different setup · No verified switch':'Individual clear · No verified switch')+'</small></div>'+rcRun(first,i,0)+(rows.length>1?'<details><summary>See '+(rows.length-1)+' more '+(rows.length===2?'run':'runs')+'</summary>'+rows.slice(1).map((r,j)=>rcRun(r,i,j+1)).join('')+'</details>':'')+'</div>'
+ }).join('')
+}
+$('rcSlots').innerHTML=rcData.map((v,i)=>rcSlot(i)).join('')
+function rcUpdate(e){
+ const el=e.target,k=el.dataset.key
+ if(!k||el.tagName==='SELECT'&&e.type!=='change'||el.tagName==='INPUT'&&e.type!=='input')return
+ const slot=el.closest('[data-slot]'),i=+slot.dataset.slot
+ if(k==='c'||k==='s'){
+  const c=k==='c'?el.value:rcData[i].c,choices=data.filter(d=>d.c===c)
+  rcData[i]={...rcBlank(),c,s:k==='s'?el.value:choices.length===1?choices[0].s:''}
+  slot.outerHTML=rcSlot(i)
+  $('rcSlots').querySelector('[data-slot="'+i+'"] [data-key="'+(k==='c'&&choices.length>1?'s':k)+'"]').focus({preventScroll:true})
+ }else{
+  rcData[i][k]=el.value
+  $('rcIssue'+i).textContent=''
+ }
+ rcRefresh(true)
+}
+$('rcSlots').oninput=$('rcSlots').onchange=rcUpdate
+$('rcSlots').onclick=e=>{
+ if(e.target.dataset.clear===undefined)return
+ let i=+e.target.dataset.clear
+ rcData[i]=rcBlank();e.target.closest('[data-slot]').outerHTML=rcSlot(i);rcRefresh(true)
+}
+$('rcScan').onclick=rcScanRoster
+rcRefresh()
 
 </script></body></html>
